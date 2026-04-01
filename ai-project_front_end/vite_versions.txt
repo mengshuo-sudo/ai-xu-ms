@@ -1,0 +1,6 @@
+vite_cmd_exists=True
+vite_ps1_exists=True
+vite_bin_exists=True
+node_vite_js=vite/5.4.21 win32-x64 node-v24.12.0
+bin_vite_cmd=vite/5.4.21 win32-x64 node-v24.12.0
+npx_vite=vite/5.4.21 win32-x64 node-v24.12.0
